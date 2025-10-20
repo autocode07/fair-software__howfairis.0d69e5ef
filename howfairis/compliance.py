@@ -37,7 +37,8 @@ class Compliance:
         return isinstance(other, Compliance) and [s is o for s, o in zip(self._state, other._state)] == [True] * 5
 
     def __iter__(self):
-        return self
+        """TODO: Implement this function"""
+        pass
 
     def __next__(self):
         if self._index < 5:
