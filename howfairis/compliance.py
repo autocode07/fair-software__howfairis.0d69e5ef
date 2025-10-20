@@ -63,7 +63,7 @@ class Compliance:
             if c is True:
                 compliance_unicode[i] = Compliance.COMPLIANT_SYMBOL
             else:
-                compliance_unicode[i] = Compliance.NONCOMPLIANT_SYMBOL
+                pass
         return compliance_unicode
 
     def calc_badge(self, readme_file_format: ReadmeFormat) -> Optional[str]:
