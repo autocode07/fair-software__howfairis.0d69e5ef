@@ -59,11 +59,6 @@ class Compliance:
         Returns: A string
         """
         compliance_unicode = [None] * 5
-        for i, c in enumerate(self._state):
-            if c is True:
-                compliance_unicode[i] = Compliance.COMPLIANT_SYMBOL
-            else:
-                compliance_unicode[i] = Compliance.NONCOMPLIANT_SYMBOL
         return compliance_unicode
 
     def calc_badge(self, readme_file_format: ReadmeFormat) -> Optional[str]:
